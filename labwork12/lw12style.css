@@ -1,0 +1,14 @@
+body {
+  border: 10px solid black;
+  display: flow-root;
+}
+
+#heartbeat {
+  float: left;
+  margin-right: 10px;
+}
+
+#one-piece {
+  float: right;
+  margin-left: 10px;
+}

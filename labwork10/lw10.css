@@ -1,0 +1,9 @@
+body { margin: 0; font-family: Arial, sans-serif; }
+nav { background: #2d69a6; }
+ul { list-style: none; margin: 0; padding: 0; }
+nav > ul { display: flex; }
+a { display: block; padding: 15px 20px; color: white; text-decoration: none; }
+a:hover { background: #0055aa; }
+.dropdown { position: relative; }
+.menu { display: none; position: absolute; background: #003366; min-width: 200px; }
+.dropdown:hover .menu { display: block; }
