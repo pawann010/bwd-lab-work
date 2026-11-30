@@ -10,7 +10,7 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  background: linear-gradient(to bottom, #6a1b9a, #b84fd8, #5b2bb5);
+  background: linear-gradient(to bottom, #0ebb36, #b84fd8, #5b2bb5);
 }
 
 .wrapper {
